@@ -175,6 +175,8 @@
         "jon": {
           "kcal": 710,
           "protein": 71.4,
+          "fat": 19.5,
+          "carbs": 54.8,
           "fibre": 13.7,
           "salt": 1.85,
           "plateGrams": 508
@@ -182,6 +184,8 @@
         "cheryl": {
           "kcal": 533,
           "protein": 53.6,
+          "fat": 14.7,
+          "carbs": 41.1,
           "fibre": 10.3,
           "salt": 1.39,
           "plateGrams": 381
@@ -202,6 +206,8 @@
             "grams": 345,
             "kcal": 482,
             "protein": 48.5,
+            "fat": 13.3,
+            "carbs": 37.2,
             "fibre": 9.3,
             "salt": 1.26,
             "source": "derived"
@@ -210,6 +216,8 @@
             "grams": 259,
             "kcal": 362,
             "protein": 36.4,
+            "fat": 10.0,
+            "carbs": 27.9,
             "fibre": 7.0,
             "salt": 0.95,
             "source": "derived"
@@ -499,6 +507,8 @@
         "jon": {
           "kcal": 708,
           "protein": 63.3,
+          "fat": 17.8,
+          "carbs": 65.1,
           "fibre": 13.2,
           "salt": 1.6,
           "plateGrams": 648
@@ -506,6 +516,8 @@
         "cheryl": {
           "kcal": 531,
           "protein": 47.5,
+          "fat": 13.4,
+          "carbs": 48.8,
           "fibre": 9.9,
           "salt": 1.2,
           "plateGrams": 486
@@ -526,6 +538,8 @@
             "grams": 440,
             "kcal": 481,
             "protein": 43.0,
+            "fat": 12.1,
+            "carbs": 44.2,
             "fibre": 9.0,
             "salt": 1.08,
             "source": "derived"
@@ -534,6 +548,8 @@
             "grams": 330,
             "kcal": 361,
             "protein": 32.2,
+            "fat": 9.1,
+            "carbs": 33.2,
             "fibre": 6.8,
             "salt": 0.81,
             "source": "derived"
@@ -753,6 +769,8 @@
         "jon": {
           "kcal": 719,
           "protein": 50.8,
+          "fat": 23.3,
+          "carbs": 69.5,
           "fibre": 12.6,
           "salt": 2.75,
           "plateGrams": 629,
@@ -761,6 +779,8 @@
         "cheryl": {
           "kcal": 540,
           "protein": 38.1,
+          "fat": 17.5,
+          "carbs": 52.2,
           "fibre": 9.4,
           "salt": 2.07,
           "plateGrams": 472
@@ -988,6 +1008,8 @@
         "jon": {
           "kcal": 709,
           "protein": 64.2,
+          "fat": 30.6,
+          "carbs": 39.8,
           "fibre": 16.6,
           "salt": 1.75,
           "plateGrams": 580,
@@ -996,6 +1018,8 @@
         "cheryl": {
           "kcal": 532,
           "protein": 48.2,
+          "fat": 23.0,
+          "carbs": 29.9,
           "fibre": 12.5,
           "salt": 1.31,
           "plateGrams": 435
@@ -1016,6 +1040,8 @@
             "grams": 395,
             "kcal": 483,
             "protein": 43.7,
+            "fat": 20.9,
+            "carbs": 27.1,
             "fibre": 11.3,
             "salt": 1.19,
             "source": "derived"
@@ -1024,6 +1050,8 @@
             "grams": 296,
             "kcal": 362,
             "protein": 32.8,
+            "fat": 15.6,
+            "carbs": 20.3,
             "fibre": 8.5,
             "salt": 0.89,
             "source": "derived"
@@ -1249,6 +1277,8 @@
         "jon": {
           "kcal": 710,
           "protein": 70.6,
+          "fat": 18.6,
+          "carbs": 51.7,
           "fibre": 19.3,
           "salt": 1.93,
           "plateGrams": 720
@@ -1256,6 +1286,8 @@
         "cheryl": {
           "kcal": 532,
           "protein": 52.9,
+          "fat": 13.9,
+          "carbs": 38.7,
           "fibre": 14.5,
           "salt": 1.45,
           "plateGrams": 540
@@ -1274,6 +1306,8 @@
             "grams": 487,
             "kcal": 480,
             "protein": 47.7,
+            "fat": 12.6,
+            "carbs": 34.9,
             "fibre": 13.1,
             "salt": 1.3,
             "source": "derived"
@@ -1282,6 +1316,8 @@
             "grams": 365,
             "kcal": 360,
             "protein": 35.8,
+            "fat": 9.4,
+            "carbs": 26.2,
             "fibre": 9.8,
             "salt": 0.98,
             "source": "derived"
@@ -1427,6 +1463,8 @@
         "jon": {
           "kcal": 711,
           "protein": 60.0,
+          "fat": 36.2,
+          "carbs": 28.0,
           "fibre": 11.8,
           "salt": 1.33,
           "plateGrams": 476,
@@ -1435,6 +1473,8 @@
         "cheryl": {
           "kcal": 533,
           "protein": 45.0,
+          "fat": 27.1,
+          "carbs": 21.0,
           "fibre": 8.9,
           "salt": 1.0,
           "plateGrams": 357
@@ -1455,6 +1495,8 @@
             "grams": 320,
             "kcal": 478,
             "protein": 40.4,
+            "fat": 24.3,
+            "carbs": 18.8,
             "fibre": 7.9,
             "salt": 0.89,
             "source": "derived"
@@ -1463,6 +1505,8 @@
             "grams": 240,
             "kcal": 358,
             "protein": 30.3,
+            "fat": 18.2,
+            "carbs": 14.1,
             "fibre": 5.9,
             "salt": 0.67,
             "source": "derived"
@@ -1685,6 +1729,8 @@
         "jon": {
           "kcal": 709,
           "protein": 69.6,
+          "fat": 13.1,
+          "carbs": 70.5,
           "fibre": 17.4,
           "salt": 1.5,
           "plateGrams": 724,
@@ -1693,6 +1739,8 @@
         "cheryl": {
           "kcal": 532,
           "protein": 52.2,
+          "fat": 9.8,
+          "carbs": 52.9,
           "fibre": 13.0,
           "salt": 1.13,
           "plateGrams": 543
@@ -1912,6 +1960,8 @@
         "jon": {
           "kcal": 708,
           "protein": 68.4,
+          "fat": 25.6,
+          "carbs": 47.5,
           "fibre": 12.0,
           "salt": 1.97,
           "plateGrams": 560,
@@ -1920,6 +1970,8 @@
         "cheryl": {
           "kcal": 531,
           "protein": 51.3,
+          "fat": 19.2,
+          "carbs": 35.6,
           "fibre": 9.0,
           "salt": 1.48,
           "plateGrams": 420
@@ -1939,6 +1991,8 @@
             "grams": 380,
             "kcal": 480,
             "protein": 46.4,
+            "fat": 17.4,
+            "carbs": 32.2,
             "fibre": 8.1,
             "salt": 1.34,
             "source": "derived"
@@ -1947,6 +2001,8 @@
             "grams": 285,
             "kcal": 360,
             "protein": 34.8,
+            "fat": 13.0,
+            "carbs": 24.1,
             "fibre": 6.1,
             "salt": 1.01,
             "source": "derived"
@@ -2174,6 +2230,8 @@
         "jon": {
           "kcal": 708,
           "protein": 47.7,
+          "fat": 29.5,
+          "carbs": 55.4,
           "fibre": 15.0,
           "salt": 1.16,
           "plateGrams": 576,
@@ -2182,6 +2240,8 @@
         "cheryl": {
           "kcal": 531,
           "protein": 35.8,
+          "fat": 22.1,
+          "carbs": 41.5,
           "fibre": 11.3,
           "salt": 0.87,
           "plateGrams": 432
@@ -2437,6 +2497,8 @@
         "jon": {
           "kcal": 678,
           "protein": 49.2,
+          "fat": 25.6,
+          "carbs": 56.2,
           "fibre": 11.0,
           "salt": 2.32,
           "plateGrams": 547,
@@ -2445,6 +2507,8 @@
         "cheryl": {
           "kcal": 508,
           "protein": 36.9,
+          "fat": 19.2,
+          "carbs": 42.1,
           "fibre": 8.2,
           "salt": 1.74,
           "plateGrams": 411
@@ -2464,6 +2528,8 @@
             "grams": 375,
             "kcal": 463,
             "protein": 33.6,
+            "fat": 17.5,
+            "carbs": 38.4,
             "fibre": 7.5,
             "salt": 1.59,
             "source": "derived"
@@ -2472,6 +2538,8 @@
             "grams": 281,
             "kcal": 347,
             "protein": 25.2,
+            "fat": 13.1,
+            "carbs": 28.8,
             "fibre": 5.6,
             "salt": 1.19,
             "source": "derived"
@@ -2648,6 +2716,8 @@
         "jon": {
           "kcal": 711,
           "protein": 66.6,
+          "fat": 30.2,
+          "carbs": 40.7,
           "fibre": 8.2,
           "salt": 2.44,
           "plateGrams": 660,
@@ -2656,6 +2726,8 @@
         "cheryl": {
           "kcal": 533,
           "protein": 49.9,
+          "fat": 22.6,
+          "carbs": 30.5,
           "fibre": 6.1,
           "salt": 1.83,
           "plateGrams": 495
@@ -2675,6 +2747,8 @@
             "grams": 445,
             "kcal": 479,
             "protein": 44.9,
+            "fat": 20.3,
+            "carbs": 27.4,
             "fibre": 5.5,
             "salt": 1.64,
             "source": "derived"
@@ -2683,6 +2757,8 @@
             "grams": 334,
             "kcal": 359,
             "protein": 33.7,
+            "fat": 15.2,
+            "carbs": 20.5,
             "fibre": 4.1,
             "salt": 1.23,
             "source": "derived"
@@ -2870,6 +2946,8 @@
         "jon": {
           "kcal": 711,
           "protein": 63.3,
+          "fat": 25.2,
+          "carbs": 47.1,
           "fibre": 16.8,
           "salt": 2.57,
           "plateGrams": 560,
@@ -2878,6 +2956,8 @@
         "cheryl": {
           "kcal": 533,
           "protein": 47.5,
+          "fat": 18.9,
+          "carbs": 35.3,
           "fibre": 12.6,
           "salt": 1.93,
           "plateGrams": 420
@@ -2898,6 +2978,8 @@
             "grams": 380,
             "kcal": 482,
             "protein": 42.9,
+            "fat": 17.1,
+            "carbs": 31.9,
             "fibre": 11.4,
             "salt": 1.75,
             "source": "derived"
@@ -2906,6 +2988,8 @@
             "grams": 285,
             "kcal": 362,
             "protein": 32.2,
+            "fat": 12.8,
+            "carbs": 24.0,
             "fibre": 8.6,
             "salt": 1.31,
             "source": "derived"
@@ -3101,6 +3185,8 @@
         "jon": {
           "kcal": 845,
           "protein": 66.5,
+          "fat": 26.2,
+          "carbs": 69.7,
           "fibre": 25.2,
           "salt": 3.0,
           "plateGrams": 1090,
@@ -3109,6 +3195,8 @@
         "cheryl": {
           "kcal": 634,
           "protein": 49.9,
+          "fat": 19.7,
+          "carbs": 52.3,
           "fibre": 18.9,
           "salt": 2.25,
           "plateGrams": 817
@@ -3243,6 +3331,8 @@
         "jon": {
           "kcal": 334,
           "protein": 42.5,
+          "fat": 10.1,
+          "carbs": 12.1,
           "fibre": 4.9,
           "salt": 1.8,
           "plateGrams": 356,
@@ -3251,6 +3341,8 @@
         "cheryl": {
           "kcal": 251,
           "protein": 31.9,
+          "fat": 7.6,
+          "carbs": 9.1,
           "fibre": 3.7,
           "salt": 1.35,
           "plateGrams": 267
@@ -3408,6 +3500,8 @@
         "jon": {
           "kcal": 354,
           "protein": 57.8,
+          "fat": 2.9,
+          "carbs": 14.3,
           "fibre": 5.6,
           "salt": 2.8,
           "plateGrams": 621
@@ -3415,6 +3509,8 @@
         "cheryl": {
           "kcal": 266,
           "protein": 43.3,
+          "fat": 2.2,
+          "carbs": 10.7,
           "fibre": 4.2,
           "salt": 2.1,
           "plateGrams": 465
@@ -3574,6 +3670,8 @@
         "jon": {
           "kcal": 503,
           "protein": 52.7,
+          "fat": 17.3,
+          "carbs": 27.8,
           "fibre": 12.9,
           "salt": 1.04,
           "plateGrams": 520
@@ -3581,6 +3679,8 @@
         "cheryl": {
           "kcal": 377,
           "protein": 39.5,
+          "fat": 13.0,
+          "carbs": 20.9,
           "fibre": 9.7,
           "salt": 0.78,
           "plateGrams": 390
@@ -3701,6 +3801,8 @@
         "jon": {
           "kcal": 494,
           "protein": 50.8,
+          "fat": 24.7,
+          "carbs": 21.0,
           "fibre": 8.2,
           "salt": 0.85,
           "plateGrams": 660
@@ -3708,6 +3810,8 @@
         "cheryl": {
           "kcal": 371,
           "protein": 38.1,
+          "fat": 18.5,
+          "carbs": 15.8,
           "fibre": 6.1,
           "salt": 0.64,
           "plateGrams": 495
@@ -3889,6 +3993,8 @@
         "jon": {
           "kcal": 481,
           "protein": 43.2,
+          "fat": 15.6,
+          "carbs": 39.5,
           "fibre": 11.3,
           "salt": 2.43,
           "plateGrams": 720
@@ -3896,6 +4002,8 @@
         "cheryl": {
           "kcal": 361,
           "protein": 32.4,
+          "fat": 11.7,
+          "carbs": 29.6,
           "fibre": 8.5,
           "salt": 1.82,
           "plateGrams": 540
@@ -3911,6 +4019,8 @@
             "grams": 720,
             "kcal": 481,
             "protein": 43.2,
+            "fat": 15.6,
+            "carbs": 39.5,
             "fibre": 11.3,
             "salt": 2.43,
             "source": "derived"
@@ -3919,6 +4029,8 @@
             "grams": 540,
             "kcal": 361,
             "protein": 32.4,
+            "fat": 11.7,
+            "carbs": 29.6,
             "fibre": 8.5,
             "salt": 1.82,
             "source": "derived"
@@ -4112,6 +4224,8 @@
         "jon": {
           "kcal": 478,
           "protein": 43.7,
+          "fat": 19.2,
+          "carbs": 28.9,
           "fibre": 10.8,
           "salt": 1.64,
           "plateGrams": 444
@@ -4119,6 +4233,8 @@
         "cheryl": {
           "kcal": 359,
           "protein": 32.8,
+          "fat": 14.5,
+          "carbs": 21.7,
           "fibre": 8.1,
           "salt": 1.23,
           "plateGrams": 333
@@ -4134,6 +4250,8 @@
             "grams": 445,
             "kcal": 480,
             "protein": 43.8,
+            "fat": 19.3,
+            "carbs": 29.0,
             "fibre": 10.8,
             "salt": 1.64,
             "source": "derived"
@@ -4142,6 +4260,8 @@
             "grams": 334,
             "kcal": 360,
             "protein": 32.8,
+            "fat": 14.5,
+            "carbs": 21.8,
             "fibre": 8.1,
             "salt": 1.23,
             "source": "derived"
@@ -4312,6 +4432,8 @@
         "jon": {
           "kcal": 515,
           "protein": 63.1,
+          "fat": 9.6,
+          "carbs": 34.9,
           "fibre": 14.3,
           "salt": 1.04,
           "plateGrams": 584,
@@ -4320,6 +4442,8 @@
         "cheryl": {
           "kcal": 386,
           "protein": 47.3,
+          "fat": 7.2,
+          "carbs": 26.1,
           "fibre": 10.7,
           "salt": 0.78,
           "plateGrams": 438
@@ -4523,6 +4647,8 @@
         "jon": {
           "kcal": 445,
           "protein": 54.5,
+          "fat": 4.1,
+          "carbs": 43.7,
           "fibre": 8.0,
           "salt": 1.33,
           "plateGrams": 384,
@@ -4531,6 +4657,8 @@
         "cheryl": {
           "kcal": 334,
           "protein": 40.9,
+          "fat": 3.0,
+          "carbs": 32.8,
           "fibre": 6.0,
           "salt": 1.0,
           "plateGrams": 288
@@ -4783,6 +4911,8 @@
         "jon": {
           "kcal": 507,
           "protein": 57.2,
+          "fat": 14.7,
+          "carbs": 33.7,
           "fibre": 8.5,
           "salt": 0.98,
           "plateGrams": 528,
@@ -4791,6 +4921,8 @@
         "cheryl": {
           "kcal": 380,
           "protein": 42.9,
+          "fat": 11.0,
+          "carbs": 25.3,
           "fibre": 6.4,
           "salt": 0.74,
           "plateGrams": 396
@@ -5049,6 +5181,8 @@
         "jon": {
           "kcal": 510,
           "protein": 42.3,
+          "fat": 14.8,
+          "carbs": 46.6,
           "fibre": 10.9,
           "salt": 2.03,
           "plateGrams": 580,
@@ -5057,6 +5191,8 @@
         "cheryl": {
           "kcal": 383,
           "protein": 31.7,
+          "fat": 11.1,
+          "carbs": 35.0,
           "fibre": 8.2,
           "salt": 1.52,
           "plateGrams": 435
@@ -5266,6 +5402,8 @@
         "jon": {
           "kcal": 480,
           "protein": 50.8,
+          "fat": 16.2,
+          "carbs": 29.7,
           "fibre": 5.9,
           "salt": 1.57,
           "plateGrams": 484,
@@ -5274,6 +5412,8 @@
         "cheryl": {
           "kcal": 360,
           "protein": 38.1,
+          "fat": 12.1,
+          "carbs": 22.3,
           "fibre": 4.4,
           "salt": 1.18,
           "plateGrams": 363
@@ -5289,6 +5429,8 @@
             "grams": 485,
             "kcal": 481,
             "protein": 50.9,
+            "fat": 16.2,
+            "carbs": 29.8,
             "fibre": 6.0,
             "salt": 1.57,
             "source": "derived"
@@ -5297,6 +5439,8 @@
             "grams": 364,
             "kcal": 361,
             "protein": 38.2,
+            "fat": 12.2,
+            "carbs": 22.4,
             "fibre": 4.5,
             "salt": 1.18,
             "source": "derived"
@@ -5527,6 +5671,8 @@
         "jon": {
           "kcal": 713,
           "protein": 60.7,
+          "fat": 22.3,
+          "carbs": 59.4,
           "fibre": 12.0,
           "salt": 1.89,
           "plateGrams": 640
@@ -5534,6 +5680,8 @@
         "cheryl": {
           "kcal": 535,
           "protein": 45.5,
+          "fat": 16.7,
+          "carbs": 44.6,
           "fibre": 9.0,
           "salt": 1.42,
           "plateGrams": 480
@@ -5553,6 +5701,8 @@
             "grams": 430,
             "kcal": 479,
             "protein": 40.8,
+            "fat": 15.0,
+            "carbs": 39.9,
             "fibre": 8.1,
             "salt": 1.27,
             "source": "derived"
@@ -5561,6 +5711,8 @@
             "grams": 322,
             "kcal": 359,
             "protein": 30.6,
+            "fat": 11.2,
+            "carbs": 29.9,
             "fibre": 6.1,
             "salt": 0.95,
             "source": "derived"
@@ -5768,6 +5920,8 @@
         "jon": {
           "kcal": 710,
           "protein": 62.9,
+          "fat": 21.5,
+          "carbs": 58.3,
           "fibre": 11.1,
           "salt": 2.01,
           "plateGrams": 560,
@@ -5776,6 +5930,8 @@
         "cheryl": {
           "kcal": 533,
           "protein": 47.2,
+          "fat": 16.1,
+          "carbs": 43.8,
           "fibre": 8.3,
           "salt": 1.51,
           "plateGrams": 420
@@ -5795,6 +5951,8 @@
             "grams": 380,
             "kcal": 482,
             "protein": 42.7,
+            "fat": 14.6,
+            "carbs": 39.6,
             "fibre": 7.5,
             "salt": 1.36,
             "source": "derived"
@@ -5803,6 +5961,8 @@
             "grams": 285,
             "kcal": 362,
             "protein": 32.0,
+            "fat": 10.9,
+            "carbs": 29.7,
             "fibre": 5.6,
             "salt": 1.02,
             "source": "derived"
@@ -5981,6 +6141,8 @@
         "jon": {
           "kcal": 682,
           "protein": 67.5,
+          "fat": 16.0,
+          "carbs": 57.3,
           "fibre": 16.6,
           "salt": 1.76,
           "plateGrams": 638,
@@ -5989,6 +6151,8 @@
         "cheryl": {
           "kcal": 512,
           "protein": 50.6,
+          "fat": 12.0,
+          "carbs": 43.0,
           "fibre": 12.5,
           "salt": 1.32,
           "plateGrams": 479
@@ -6008,6 +6172,8 @@
             "grams": 465,
             "kcal": 495,
             "protein": 48.8,
+            "fat": 11.6,
+            "carbs": 41.6,
             "fibre": 12.1,
             "salt": 1.27,
             "source": "derived"
@@ -6016,6 +6182,8 @@
             "grams": 349,
             "kcal": 371,
             "protein": 36.6,
+            "fat": 8.7,
+            "carbs": 31.2,
             "fibre": 9.1,
             "salt": 0.95,
             "source": "derived"
@@ -6244,6 +6412,8 @@
         "jon": {
           "kcal": 710,
           "protein": 82.8,
+          "fat": 15.0,
+          "carbs": 49.2,
           "fibre": 19.1,
           "salt": 2.54,
           "plateGrams": 716,
@@ -6252,6 +6422,8 @@
         "cheryl": {
           "kcal": 532,
           "protein": 62.1,
+          "fat": 11.3,
+          "carbs": 36.9,
           "fibre": 14.3,
           "salt": 1.91,
           "plateGrams": 537
@@ -6271,6 +6443,8 @@
             "grams": 495,
             "kcal": 486,
             "protein": 56.6,
+            "fat": 10.3,
+            "carbs": 33.7,
             "fibre": 13.0,
             "salt": 1.74,
             "source": "derived"
@@ -6279,6 +6453,8 @@
             "grams": 371,
             "kcal": 364,
             "protein": 42.5,
+            "fat": 7.7,
+            "carbs": 25.2,
             "fibre": 9.8,
             "salt": 1.3,
             "source": "derived"
@@ -6505,6 +6681,8 @@
         "jon": {
           "kcal": 707,
           "protein": 53.2,
+          "fat": 22.9,
+          "carbs": 63.4,
           "fibre": 16.0,
           "salt": 2.16,
           "plateGrams": 608,
@@ -6513,6 +6691,8 @@
         "cheryl": {
           "kcal": 530,
           "protein": 39.9,
+          "fat": 17.2,
+          "carbs": 47.5,
           "fibre": 12.0,
           "salt": 1.62,
           "plateGrams": 456
@@ -6708,6 +6888,8 @@
         "jon": {
           "kcal": 709,
           "protein": 83.4,
+          "fat": 13.1,
+          "carbs": 57.2,
           "fibre": 16.8,
           "salt": 1.07,
           "plateGrams": 712,
@@ -6716,6 +6898,8 @@
         "cheryl": {
           "kcal": 532,
           "protein": 62.6,
+          "fat": 9.8,
+          "carbs": 42.9,
           "fibre": 12.6,
           "salt": 0.8,
           "plateGrams": 534
@@ -6735,6 +6919,8 @@
             "grams": 480,
             "kcal": 478,
             "protein": 56.2,
+            "fat": 8.8,
+            "carbs": 38.6,
             "fibre": 11.4,
             "salt": 0.72,
             "source": "derived"
@@ -6743,6 +6929,8 @@
             "grams": 360,
             "kcal": 358,
             "protein": 42.2,
+            "fat": 6.6,
+            "carbs": 28.9,
             "fibre": 8.6,
             "salt": 0.54,
             "source": "derived"
@@ -6984,6 +7172,8 @@
         "jon": {
           "kcal": 701,
           "protein": 68.4,
+          "fat": 18.4,
+          "carbs": 58.1,
           "fibre": 19.3,
           "salt": 2.25,
           "plateGrams": 694,
@@ -6992,6 +7182,8 @@
         "cheryl": {
           "kcal": 526,
           "protein": 51.3,
+          "fat": 13.8,
+          "carbs": 43.6,
           "fibre": 14.5,
           "salt": 1.69,
           "plateGrams": 520
@@ -7011,6 +7203,8 @@
             "grams": 475,
             "kcal": 478,
             "protein": 46.7,
+            "fat": 12.5,
+            "carbs": 39.6,
             "fibre": 13.2,
             "salt": 1.54,
             "source": "derived"
@@ -7224,6 +7418,8 @@
         "jon": {
           "kcal": 708,
           "protein": 67.7,
+          "fat": 19.3,
+          "carbs": 56.7,
           "fibre": 17.4,
           "salt": 1.28,
           "plateGrams": 632
@@ -7231,6 +7427,8 @@
         "cheryl": {
           "kcal": 531,
           "protein": 50.8,
+          "fat": 14.4,
+          "carbs": 42.5,
           "fibre": 13.0,
           "salt": 0.96,
           "plateGrams": 474
@@ -7250,6 +7448,8 @@
             "grams": 430,
             "kcal": 482,
             "protein": 46.1,
+            "fat": 13.1,
+            "carbs": 38.6,
             "fibre": 11.8,
             "salt": 0.87,
             "source": "derived"
@@ -7258,6 +7458,8 @@
             "grams": 322,
             "kcal": 362,
             "protein": 34.6,
+            "fat": 9.8,
+            "carbs": 29.0,
             "fibre": 8.9,
             "salt": 0.65,
             "source": "derived"
@@ -7458,6 +7660,8 @@
         "jon": {
           "kcal": 482,
           "protein": 56.1,
+          "fat": 13.5,
+          "carbs": 24.9,
           "fibre": 9.8,
           "salt": 2.2,
           "plateGrams": 492
@@ -7465,6 +7669,8 @@
         "cheryl": {
           "kcal": 362,
           "protein": 42.1,
+          "fat": 10.1,
+          "carbs": 18.7,
           "fibre": 7.4,
           "salt": 1.65,
           "plateGrams": 369
@@ -7657,6 +7863,8 @@
         "jon": {
           "kcal": 482,
           "protein": 56.1,
+          "fat": 14.5,
+          "carbs": 25.2,
           "fibre": 9.5,
           "salt": 1.29,
           "plateGrams": 516,
@@ -7665,6 +7873,8 @@
         "cheryl": {
           "kcal": 362,
           "protein": 42.1,
+          "fat": 10.9,
+          "carbs": 18.9,
           "fibre": 7.1,
           "salt": 0.97,
           "plateGrams": 387
@@ -7904,6 +8114,8 @@
         "jon": {
           "kcal": 714,
           "protein": 82.2,
+          "fat": 13.6,
+          "carbs": 53.7,
           "fibre": 19.9,
           "salt": 1.58,
           "plateGrams": 668,
@@ -7912,6 +8124,8 @@
         "cheryl": {
           "kcal": 536,
           "protein": 61.7,
+          "fat": 10.2,
+          "carbs": 40.3,
           "fibre": 14.9,
           "salt": 1.19,
           "plateGrams": 501
@@ -7931,6 +8145,8 @@
             "grams": 475,
             "kcal": 494,
             "protein": 56.8,
+            "fat": 9.4,
+            "carbs": 37.2,
             "fibre": 13.8,
             "salt": 1.1,
             "source": "derived"
@@ -7939,6 +8155,8 @@
             "grams": 356,
             "kcal": 370,
             "protein": 42.6,
+            "fat": 7.0,
+            "carbs": 27.8,
             "fibre": 10.4,
             "salt": 0.83,
             "source": "derived"
@@ -8104,6 +8322,8 @@
         "jon": {
           "kcal": 712,
           "protein": 73.1,
+          "fat": 38.5,
+          "carbs": 18.3,
           "fibre": 15.5,
           "salt": 1.3,
           "plateGrams": 712,
@@ -8112,6 +8332,8 @@
         "cheryl": {
           "kcal": 534,
           "protein": 54.8,
+          "fat": 28.9,
+          "carbs": 13.7,
           "fibre": 11.6,
           "salt": 0.98,
           "plateGrams": 534
@@ -8131,6 +8353,8 @@
             "grams": 480,
             "kcal": 480,
             "protein": 49.3,
+            "fat": 26.0,
+            "carbs": 12.3,
             "fibre": 10.4,
             "salt": 0.88,
             "source": "derived"
@@ -8139,6 +8363,8 @@
             "grams": 360,
             "kcal": 360,
             "protein": 37.0,
+            "fat": 19.4,
+            "carbs": 9.3,
             "fibre": 7.8,
             "salt": 0.66,
             "source": "derived"
@@ -8307,6 +8533,8 @@
         "jon": {
           "kcal": 721,
           "protein": 61.9,
+          "fat": 30.1,
+          "carbs": 49.1,
           "fibre": 7.0,
           "salt": 2.38,
           "plateGrams": 718
@@ -8314,6 +8542,8 @@
         "cheryl": {
           "kcal": 541,
           "protein": 46.4,
+          "fat": 22.6,
+          "carbs": 36.8,
           "fibre": 5.3,
           "salt": 1.79,
           "plateGrams": 539
@@ -8332,6 +8562,8 @@
             "grams": 478,
             "kcal": 480,
             "protein": 41.2,
+            "fat": 20.0,
+            "carbs": 32.7,
             "fibre": 4.7,
             "salt": 1.58,
             "source": "derived"
@@ -8340,6 +8572,8 @@
             "grams": 358,
             "kcal": 360,
             "protein": 30.9,
+            "fat": 15.0,
+            "carbs": 24.5,
             "fibre": 3.5,
             "salt": 1.19,
             "source": "derived"
@@ -8565,6 +8799,8 @@
         "jon": {
           "kcal": 710,
           "protein": 69.9,
+          "fat": 18.1,
+          "carbs": 61.9,
           "fibre": 14.6,
           "salt": 1.31,
           "plateGrams": 720
@@ -8572,6 +8808,8 @@
         "cheryl": {
           "kcal": 533,
           "protein": 52.4,
+          "fat": 13.6,
+          "carbs": 46.5,
           "fibre": 10.9,
           "salt": 0.98,
           "plateGrams": 540
@@ -8590,6 +8828,8 @@
             "grams": 486,
             "kcal": 480,
             "protein": 47.2,
+            "fat": 12.3,
+            "carbs": 41.8,
             "fibre": 9.9,
             "salt": 0.88,
             "source": "derived"
@@ -8598,6 +8838,8 @@
             "grams": 364,
             "kcal": 360,
             "protein": 35.4,
+            "fat": 9.2,
+            "carbs": 31.4,
             "fibre": 7.4,
             "salt": 0.66,
             "source": "derived"
@@ -8823,6 +9065,8 @@
         "jon": {
           "kcal": 705,
           "protein": 68.4,
+          "fat": 22.1,
+          "carbs": 53.4,
           "fibre": 13.6,
           "salt": 1.52,
           "plateGrams": 740
@@ -8830,6 +9074,8 @@
         "cheryl": {
           "kcal": 528,
           "protein": 51.3,
+          "fat": 16.6,
+          "carbs": 40.0,
           "fibre": 10.2,
           "salt": 1.14,
           "plateGrams": 555
@@ -8848,6 +9094,8 @@
             "grams": 504,
             "kcal": 480,
             "protein": 46.6,
+            "fat": 15.1,
+            "carbs": 36.4,
             "fibre": 9.3,
             "salt": 1.04,
             "source": "derived"
@@ -8856,6 +9104,8 @@
             "grams": 378,
             "kcal": 360,
             "protein": 35.0,
+            "fat": 11.3,
+            "carbs": 27.3,
             "fibre": 7.0,
             "salt": 0.78,
             "source": "derived"
@@ -9021,6 +9271,8 @@
         "jon": {
           "kcal": 690,
           "protein": 72.5,
+          "fat": 25.9,
+          "carbs": 38.9,
           "fibre": 13.4,
           "salt": 1.54,
           "plateGrams": 715
@@ -9028,6 +9280,8 @@
         "cheryl": {
           "kcal": 518,
           "protein": 54.4,
+          "fat": 19.4,
+          "carbs": 29.2,
           "fibre": 10.0,
           "salt": 1.16,
           "plateGrams": 535
@@ -9046,6 +9300,8 @@
             "grams": 497,
             "kcal": 480,
             "protein": 50.4,
+            "fat": 18.0,
+            "carbs": 27.0,
             "fibre": 9.3,
             "salt": 1.07,
             "source": "derived"
@@ -9054,6 +9310,8 @@
             "grams": 373,
             "kcal": 360,
             "protein": 37.8,
+            "fat": 13.5,
+            "carbs": 20.3,
             "fibre": 7.0,
             "salt": 0.8,
             "source": "derived"
@@ -9229,6 +9487,8 @@
         "jon": {
           "kcal": 704,
           "protein": 79.0,
+          "fat": 25.3,
+          "carbs": 29.1,
           "fibre": 12.1,
           "salt": 1.71,
           "plateGrams": 740
@@ -9236,6 +9496,8 @@
         "cheryl": {
           "kcal": 528,
           "protein": 59.3,
+          "fat": 19.0,
+          "carbs": 21.8,
           "fibre": 9.1,
           "salt": 1.28,
           "plateGrams": 555
@@ -9254,6 +9516,8 @@
             "grams": 505,
             "kcal": 480,
             "protein": 53.9,
+            "fat": 17.2,
+            "carbs": 19.9,
             "fibre": 8.3,
             "salt": 1.16,
             "source": "derived"
@@ -9262,6 +9526,8 @@
             "grams": 379,
             "kcal": 360,
             "protein": 40.4,
+            "fat": 12.9,
+            "carbs": 14.9,
             "fibre": 6.2,
             "salt": 0.87,
             "source": "derived"
@@ -9416,6 +9682,8 @@
         "jon": {
           "kcal": 708,
           "protein": 47.3,
+          "fat": 30.0,
+          "carbs": 56.7,
           "fibre": 11.5,
           "salt": 1.66,
           "plateGrams": 549
@@ -9423,6 +9691,8 @@
         "cheryl": {
           "kcal": 531,
           "protein": 35.4,
+          "fat": 22.5,
+          "carbs": 42.5,
           "fibre": 8.7,
           "salt": 1.24,
           "plateGrams": 412
@@ -9441,6 +9711,8 @@
             "grams": 372,
             "kcal": 480,
             "protein": 32.1,
+            "fat": 20.4,
+            "carbs": 38.4,
             "fibre": 7.8,
             "salt": 1.13,
             "source": "derived"
@@ -9449,6 +9721,8 @@
             "grams": 279,
             "kcal": 360,
             "protein": 24.1,
+            "fat": 15.3,
+            "carbs": 28.8,
             "fibre": 5.8,
             "salt": 0.85,
             "source": "derived"
@@ -9661,6 +9935,8 @@
         "jon": {
           "kcal": 714,
           "protein": 74.6,
+          "fat": 18.4,
+          "carbs": 59.3,
           "fibre": 8.1,
           "salt": 1.42,
           "plateGrams": 535
@@ -9668,6 +9944,8 @@
         "cheryl": {
           "kcal": 536,
           "protein": 55.9,
+          "fat": 13.8,
+          "carbs": 44.5,
           "fibre": 6.1,
           "salt": 1.06,
           "plateGrams": 401
@@ -9686,6 +9964,8 @@
             "grams": 360,
             "kcal": 480,
             "protein": 50.2,
+            "fat": 12.4,
+            "carbs": 39.9,
             "fibre": 5.4,
             "salt": 0.95,
             "source": "derived"
@@ -9694,6 +9974,8 @@
             "grams": 270,
             "kcal": 360,
             "protein": 37.7,
+            "fat": 9.3,
+            "carbs": 29.9,
             "fibre": 4.1,
             "salt": 0.71,
             "source": "derived"
@@ -9919,6 +10201,8 @@
         "jon": {
           "kcal": 698,
           "protein": 62.9,
+          "fat": 11.5,
+          "carbs": 84.3,
           "fibre": 4.3,
           "salt": 2.07,
           "plateGrams": 558
@@ -9926,6 +10210,8 @@
         "cheryl": {
           "kcal": 524,
           "protein": 47.2,
+          "fat": 8.6,
+          "carbs": 63.3,
           "fibre": 3.2,
           "salt": 1.55,
           "plateGrams": 419
@@ -9944,6 +10230,8 @@
             "grams": 384,
             "kcal": 480,
             "protein": 43.3,
+            "fat": 7.9,
+            "carbs": 57.9,
             "fibre": 3.0,
             "salt": 1.42,
             "source": "derived"
@@ -9952,6 +10240,8 @@
             "grams": 288,
             "kcal": 360,
             "protein": 32.5,
+            "fat": 5.9,
+            "carbs": 43.5,
             "fibre": 2.2,
             "salt": 1.06,
             "source": "derived"
@@ -10138,6 +10428,8 @@
         "jon": {
           "kcal": 714,
           "protein": 54.3,
+          "fat": 23.3,
+          "carbs": 61.9,
           "fibre": 16.1,
           "salt": 2.29,
           "plateGrams": 540
@@ -10145,6 +10437,8 @@
         "cheryl": {
           "kcal": 536,
           "protein": 40.8,
+          "fat": 17.5,
+          "carbs": 46.4,
           "fibre": 12.0,
           "salt": 1.72,
           "plateGrams": 405
@@ -10163,6 +10457,8 @@
             "grams": 363,
             "kcal": 480,
             "protein": 36.5,
+            "fat": 15.7,
+            "carbs": 41.6,
             "fibre": 10.8,
             "salt": 1.54,
             "source": "derived"
@@ -10171,6 +10467,8 @@
             "grams": 272,
             "kcal": 360,
             "protein": 27.4,
+            "fat": 11.8,
+            "carbs": 31.2,
             "fibre": 8.1,
             "salt": 1.16,
             "source": "derived"
@@ -10338,6 +10636,8 @@
         "jon": {
           "kcal": 716,
           "protein": 70.5,
+          "fat": 17.6,
+          "carbs": 65.2,
           "fibre": 11.3,
           "salt": 1.79,
           "plateGrams": 609
@@ -10345,6 +10645,8 @@
         "cheryl": {
           "kcal": 537,
           "protein": 52.8,
+          "fat": 13.2,
+          "carbs": 48.9,
           "fibre": 8.5,
           "salt": 1.34,
           "plateGrams": 456
@@ -10363,6 +10665,8 @@
             "grams": 408,
             "kcal": 480,
             "protein": 47.3,
+            "fat": 11.8,
+            "carbs": 43.7,
             "fibre": 7.6,
             "salt": 1.2,
             "source": "derived"
@@ -10371,6 +10675,8 @@
             "grams": 306,
             "kcal": 360,
             "protein": 35.5,
+            "fat": 8.9,
+            "carbs": 32.8,
             "fibre": 5.7,
             "salt": 0.9,
             "source": "derived"
@@ -10594,6 +10900,8 @@
         "jon": {
           "kcal": 719,
           "protein": 60.2,
+          "fat": 16.6,
+          "carbs": 81.2,
           "fibre": 12.0,
           "salt": 1.97,
           "plateGrams": 481
@@ -10601,6 +10909,8 @@
         "cheryl": {
           "kcal": 539,
           "protein": 49.1,
+          "fat": 12.4,
+          "carbs": 60.9,
           "fibre": 7.7,
           "salt": 1.62,
           "plateGrams": 364
@@ -10834,6 +11144,8 @@
         "jon": {
           "kcal": 710,
           "protein": 71.9,
+          "fat": 27.3,
+          "carbs": 45.1,
           "fibre": 3.7,
           "salt": 1.63,
           "plateGrams": 574
@@ -10841,6 +11153,8 @@
         "cheryl": {
           "kcal": 533,
           "protein": 53.9,
+          "fat": 20.5,
+          "carbs": 33.9,
           "fibre": 2.8,
           "salt": 1.22,
           "plateGrams": 430
@@ -10859,6 +11173,8 @@
             "grams": 388,
             "kcal": 480,
             "protein": 48.6,
+            "fat": 18.5,
+            "carbs": 30.5,
             "fibre": 2.5,
             "salt": 1.1,
             "source": "derived"
@@ -10867,6 +11183,8 @@
             "grams": 291,
             "kcal": 360,
             "protein": 36.5,
+            "fat": 13.8,
+            "carbs": 22.9,
             "fibre": 1.9,
             "salt": 0.83,
             "source": "derived"
@@ -11101,6 +11419,8 @@
         "jon": {
           "kcal": 700,
           "protein": 59.6,
+          "fat": 19.7,
+          "carbs": 66.6,
           "fibre": 4.1,
           "salt": 2.31,
           "plateGrams": 593
@@ -11108,6 +11428,8 @@
         "cheryl": {
           "kcal": 525,
           "protein": 44.7,
+          "fat": 14.8,
+          "carbs": 50.0,
           "fibre": 3.1,
           "salt": 1.73,
           "plateGrams": 445
@@ -11320,6 +11642,8 @@
         "jon": {
           "kcal": 716,
           "protein": 51.2,
+          "fat": 29.3,
+          "carbs": 60.4,
           "fibre": 5.3,
           "salt": 1.45,
           "plateGrams": 503
@@ -11327,6 +11651,8 @@
         "cheryl": {
           "kcal": 537,
           "protein": 38.4,
+          "fat": 22.0,
+          "carbs": 45.3,
           "fibre": 4.0,
           "salt": 1.09,
           "plateGrams": 377
@@ -11345,6 +11671,8 @@
             "grams": 337,
             "kcal": 480,
             "protein": 34.3,
+            "fat": 19.6,
+            "carbs": 40.5,
             "fibre": 3.6,
             "salt": 0.97,
             "source": "derived"
@@ -11353,6 +11681,8 @@
             "grams": 253,
             "kcal": 360,
             "protein": 25.7,
+            "fat": 14.7,
+            "carbs": 30.4,
             "fibre": 2.7,
             "salt": 0.73,
             "source": "derived"
@@ -11541,6 +11871,8 @@
         "jon": {
           "kcal": 700,
           "protein": 61.7,
+          "fat": 25.8,
+          "carbs": 51.8,
           "fibre": 10.2,
           "salt": 2.61,
           "plateGrams": 550
@@ -11548,6 +11880,8 @@
         "cheryl": {
           "kcal": 525,
           "protein": 46.3,
+          "fat": 19.4,
+          "carbs": 38.8,
           "fibre": 7.6,
           "salt": 1.96,
           "plateGrams": 412
@@ -11566,6 +11900,8 @@
             "grams": 377,
             "kcal": 480,
             "protein": 42.3,
+            "fat": 17.7,
+            "carbs": 35.5,
             "fibre": 7.0,
             "salt": 1.79,
             "source": "derived"
@@ -11574,6 +11910,8 @@
             "grams": 283,
             "kcal": 360,
             "protein": 31.7,
+            "fat": 13.3,
+            "carbs": 26.6,
             "fibre": 5.2,
             "salt": 1.34,
             "source": "derived"
@@ -11788,6 +12126,8 @@
         "jon": {
           "kcal": 713,
           "protein": 62.5,
+          "fat": 15.9,
+          "carbs": 75.7,
           "fibre": 10.7,
           "salt": 3.62,
           "plateGrams": 534
@@ -11795,6 +12135,8 @@
         "cheryl": {
           "kcal": 534,
           "protein": 46.8,
+          "fat": 11.9,
+          "carbs": 56.7,
           "fibre": 8.0,
           "salt": 2.72,
           "plateGrams": 401
@@ -11813,6 +12155,8 @@
             "grams": 359,
             "kcal": 480,
             "protein": 42.1,
+            "fat": 10.7,
+            "carbs": 51.0,
             "fibre": 7.2,
             "salt": 2.44,
             "source": "derived"
@@ -11821,6 +12165,8 @@
             "grams": 269,
             "kcal": 360,
             "protein": 31.6,
+            "fat": 8.0,
+            "carbs": 38.2,
             "fibre": 5.4,
             "salt": 1.83,
             "source": "derived"
@@ -12052,6 +12398,8 @@
         "jon": {
           "kcal": 709,
           "protein": 55.1,
+          "fat": 25.4,
+          "carbs": 61.7,
           "fibre": 9.8,
           "salt": 1.67,
           "plateGrams": 716
@@ -12059,6 +12407,8 @@
         "cheryl": {
           "kcal": 532,
           "protein": 41.3,
+          "fat": 19.0,
+          "carbs": 46.3,
           "fibre": 7.3,
           "salt": 1.25,
           "plateGrams": 537
@@ -12077,6 +12427,8 @@
             "grams": 485,
             "kcal": 480,
             "protein": 37.3,
+            "fat": 17.2,
+            "carbs": 41.8,
             "fibre": 6.6,
             "salt": 1.13,
             "source": "derived"
@@ -12085,6 +12437,8 @@
             "grams": 364,
             "kcal": 360,
             "protein": 28.0,
+            "fat": 12.9,
+            "carbs": 31.3,
             "fibre": 4.9,
             "salt": 0.85,
             "source": "derived"
@@ -12285,6 +12639,8 @@
         "jon": {
           "kcal": 473,
           "protein": 61.5,
+          "fat": 18.8,
+          "carbs": 14.8,
           "fibre": 2.4,
           "salt": 2.14,
           "plateGrams": 448
@@ -12292,6 +12648,8 @@
         "cheryl": {
           "kcal": 355,
           "protein": 46.1,
+          "fat": 14.1,
+          "carbs": 11.1,
           "fibre": 1.8,
           "salt": 1.6,
           "plateGrams": 336
@@ -12307,6 +12665,8 @@
             "grams": 455,
             "kcal": 480,
             "protein": 62.4,
+            "fat": 19.1,
+            "carbs": 15.0,
             "fibre": 2.4,
             "salt": 2.17,
             "source": "derived"
@@ -12315,6 +12675,8 @@
             "grams": 341,
             "kcal": 360,
             "protein": 46.8,
+            "fat": 14.3,
+            "carbs": 11.3,
             "fibre": 1.8,
             "salt": 1.63,
             "source": "derived"
@@ -12494,6 +12856,8 @@
         "jon": {
           "kcal": 471,
           "protein": 66.2,
+          "fat": 18.4,
+          "carbs": 10.4,
           "fibre": 1.6,
           "salt": 3.03,
           "plateGrams": 501
@@ -12501,6 +12865,8 @@
         "cheryl": {
           "kcal": 353,
           "protein": 49.6,
+          "fat": 13.8,
+          "carbs": 7.8,
           "fibre": 1.2,
           "salt": 2.27,
           "plateGrams": 376
@@ -12516,6 +12882,8 @@
             "grams": 511,
             "kcal": 480,
             "protein": 67.5,
+            "fat": 18.8,
+            "carbs": 10.6,
             "fibre": 1.6,
             "salt": 3.09,
             "source": "derived"
@@ -12524,6 +12892,8 @@
             "grams": 383,
             "kcal": 360,
             "protein": 50.6,
+            "fat": 14.1,
+            "carbs": 8.0,
             "fibre": 1.2,
             "salt": 2.32,
             "source": "derived"
@@ -12684,6 +13054,8 @@
         "jon": {
           "kcal": 726,
           "protein": 46.2,
+          "fat": 26.6,
+          "carbs": 71.3,
           "fibre": 7.0,
           "salt": 3.53,
           "plateGrams": 460
@@ -12691,6 +13063,8 @@
         "cheryl": {
           "kcal": 545,
           "protein": 34.6,
+          "fat": 19.9,
+          "carbs": 53.5,
           "fibre": 5.3,
           "salt": 2.65,
           "plateGrams": 345
@@ -12709,6 +13083,8 @@
             "grams": 304,
             "kcal": 480,
             "protein": 30.5,
+            "fat": 17.6,
+            "carbs": 47.2,
             "fibre": 4.6,
             "salt": 2.33,
             "source": "derived"
@@ -12717,6 +13093,8 @@
             "grams": 228,
             "kcal": 360,
             "protein": 22.9,
+            "fat": 13.2,
+            "carbs": 35.4,
             "fibre": 3.4,
             "salt": 1.75,
             "source": "derived"
@@ -12893,6 +13271,8 @@
         "jon": {
           "kcal": 724,
           "protein": 62.0,
+          "fat": 26.9,
+          "carbs": 53.0,
           "fibre": 7.7,
           "salt": 2.32,
           "plateGrams": 554
@@ -12900,6 +13280,8 @@
         "cheryl": {
           "kcal": 543,
           "protein": 46.5,
+          "fat": 20.1,
+          "carbs": 39.7,
           "fibre": 5.8,
           "salt": 1.74,
           "plateGrams": 416
@@ -12918,6 +13300,8 @@
             "grams": 367,
             "kcal": 480,
             "protein": 41.1,
+            "fat": 17.8,
+            "carbs": 35.1,
             "fibre": 5.1,
             "salt": 1.54,
             "source": "derived"
@@ -12926,6 +13310,8 @@
             "grams": 275,
             "kcal": 360,
             "protein": 30.8,
+            "fat": 13.4,
+            "carbs": 26.3,
             "fibre": 3.8,
             "salt": 1.16,
             "source": "derived"
@@ -13127,6 +13513,8 @@
         "jon": {
           "kcal": 721,
           "protein": 65.7,
+          "fat": 29.2,
+          "carbs": 44.5,
           "fibre": 9.3,
           "salt": 1.13,
           "plateGrams": 509
@@ -13134,6 +13522,8 @@
         "cheryl": {
           "kcal": 541,
           "protein": 49.3,
+          "fat": 21.9,
+          "carbs": 33.4,
           "fibre": 7.0,
           "salt": 0.85,
           "plateGrams": 382
@@ -13152,6 +13542,8 @@
             "grams": 339,
             "kcal": 480,
             "protein": 43.7,
+            "fat": 19.4,
+            "carbs": 29.6,
             "fibre": 6.2,
             "salt": 0.75,
             "source": "derived"
@@ -13160,6 +13552,8 @@
             "grams": 254,
             "kcal": 360,
             "protein": 32.8,
+            "fat": 14.6,
+            "carbs": 22.2,
             "fibre": 4.7,
             "salt": 0.56,
             "source": "derived"
@@ -13359,6 +13753,8 @@
         "jon": {
           "kcal": 706,
           "protein": 64.3,
+          "fat": 17.5,
+          "carbs": 65.2,
           "fibre": 6.6,
           "salt": 3.03,
           "plateGrams": 504
@@ -13366,6 +13762,8 @@
         "cheryl": {
           "kcal": 529,
           "protein": 48.2,
+          "fat": 13.1,
+          "carbs": 48.8,
           "fibre": 4.9,
           "salt": 2.28,
           "plateGrams": 378
@@ -13384,6 +13782,8 @@
             "grams": 343,
             "kcal": 480,
             "protein": 43.7,
+            "fat": 11.9,
+            "carbs": 44.3,
             "fibre": 4.5,
             "salt": 2.06,
             "source": "derived"
@@ -13392,6 +13792,8 @@
             "grams": 257,
             "kcal": 360,
             "protein": 32.8,
+            "fat": 8.9,
+            "carbs": 33.2,
             "fibre": 3.4,
             "salt": 1.54,
             "source": "derived"
@@ -13600,6 +14002,8 @@
         "jon": {
           "kcal": 707,
           "protein": 58.0,
+          "fat": 29.7,
+          "carbs": 47.7,
           "fibre": 15.8,
           "salt": 2.43,
           "plateGrams": 760
@@ -13607,6 +14011,8 @@
         "cheryl": {
           "kcal": 530,
           "protein": 43.5,
+          "fat": 22.3,
+          "carbs": 35.8,
           "fibre": 11.8,
           "salt": 1.82,
           "plateGrams": 570
@@ -13625,6 +14031,8 @@
             "grams": 516,
             "kcal": 480,
             "protein": 39.4,
+            "fat": 20.2,
+            "carbs": 32.4,
             "fibre": 10.7,
             "salt": 1.65,
             "source": "derived"
@@ -13633,6 +14041,8 @@
             "grams": 387,
             "kcal": 360,
             "protein": 29.5,
+            "fat": 15.1,
+            "carbs": 24.3,
             "fibre": 8.0,
             "salt": 1.24,
             "source": "derived"
@@ -13820,6 +14230,8 @@
         "jon": {
           "kcal": 713,
           "protein": 60.8,
+          "fat": 25.0,
+          "carbs": 58.3,
           "fibre": 12.4,
           "salt": 1.04,
           "plateGrams": 644
@@ -13827,6 +14239,8 @@
         "cheryl": {
           "kcal": 534,
           "protein": 45.6,
+          "fat": 18.8,
+          "carbs": 43.7,
           "fibre": 9.3,
           "salt": 0.78,
           "plateGrams": 483
@@ -13845,6 +14259,8 @@
             "grams": 434,
             "kcal": 480,
             "protein": 40.9,
+            "fat": 16.9,
+            "carbs": 39.3,
             "fibre": 8.3,
             "salt": 0.7,
             "source": "derived"
@@ -13853,6 +14269,8 @@
             "grams": 326,
             "kcal": 360,
             "protein": 30.7,
+            "fat": 12.6,
+            "carbs": 29.5,
             "fibre": 6.2,
             "salt": 0.52,
             "source": "derived"
@@ -13927,9 +14345,9 @@
   "slotTargets": {
     "breakfast": 520,
     "lunch": 480,
-    "afternoon": 190,
+    "afternoon": 490,
     "dinner": 710,
-    "note": "Any combination of these lands within about 50 kcal of 1,900. Set 19 September after the spread between the leanest and heaviest combination turned out to be 641 kcal."
+    "note": "Jon's four slots make 2,200 (7 December 2026, muscle gain). The 2:30 went from 190 to 490 and is Jon's alone, so Cheryl stays at 1,400: three-quarters of the shared slots plus her own small 2:30 on her lunch. Set at 1,900 on 19 September."
   },
   "coachRulings": {
     "source": "Coach rulings, 19 September 2026, in response to handover 4. Brief goes to v5.",

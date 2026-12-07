@@ -187,6 +187,17 @@ for owner, p in ([(r["id"], r.get("photo")) for r in DATA["recipes"]] +
     if p and not os.path.isfile(os.path.join(BASE, p.get("src", ""))):
         fail("missing photo", owner, p.get("src", "(no src)"))
 
+# 12. fat and carbs on every plate and fixed item (7 December 2026, muscle gain targets)
+for r in DATA["recipes"]:
+    if r.get("retired"): continue
+    for who in ("jon", "cheryl"):
+        p = r["plates"].get(who)
+        if isinstance(p, dict) and p.get("kcal") and ("fat" not in p or "carbs" not in p):
+            fail("no fat or carbs", r["id"], "%s's plate - run tools/add_macros.py" % who)
+for rid, v in stated.items():
+    if v.get("kcal") and ("fat" not in v or "carbs" not in v):
+        fail("no fat or carbs", rid, "run tools/add_macros.py")
+
 # ------------------------------------------------------------------- report
 if findings:
     w = max(len(f[0]) for f in findings)
