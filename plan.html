@@ -292,6 +292,10 @@ const FIXED = {
     jon:{kcal:230,protein:23.3,fat:12.2,carbs:4.5,fibre:0.6,salt:0.49}, cheryl:{kcal:0,protein:0,fat:0,carbs:0,fibre:0,salt:0}},
   /* The bigger 2:30, 7 December 2026: Jon went to 2,200 for muscle gain and Cheryl stayed at
      1,400, so the extra 300 lands on the one slot that is his alone - one of four ~40g feeds. */
+  /* Mid-morning, added 7 December 2026 alongside the 2:30: Jon thought 490 too much for one
+     snack, so the extra is two feeds - a protein drink mid-morning, a lighter 2:30. */
+  "whey-milk": {name:"35g whey shaken with 300ml semi-skimmed milk",
+    jon:{kcal:283,protein:38.1,fat:7.3,carbs:16.1,fibre:0.2,salt:0.51}, cheryl:{kcal:0,protein:0,fat:0,carbs:0,fibre:0,salt:0}},
   "chicken-wrap": {name:"Chicken, soft cheese and rocket wrap, and an apple",
     jon:{kcal:455,protein:45.1,fat:7.6,carbs:48,fibre:4.8,salt:1.0}, cheryl:{kcal:0,protein:0,fat:0,carbs:0,fibre:0,salt:0}},
   "oats-pot": {name:"Overnight protein oats with blueberries and peanut butter",
@@ -316,7 +320,7 @@ const FIXED = {
 Object.entries({"berry-oat":3,"skyr-bowl":3,"cherry-berry":5,"almond-blueberry":5,"pb-banana-oats":12,"gingerbread":5,"bacon-cottage":10,"salmon-eggs":15,"milbona":0,"huel-milbona":0,"banana-skyr":1,
   "banana-skyr-150":1,"huel-bar":0,"whey-pear":1,"none":0,"own-thing":0,"cheat-meal":0,"roast-beef":90,"roast-pork":90,"roast-chicken":90,"roast-turkey":90,"roast-lamb":90,"roast-ham":90,"ms-bought":0,
   "huel-bottle":0,"sunday-roast":20,"prawns-pear":0,"work-pizza":0,"cottage-rye":2,"eggs-dukkah":12,"biltong-apple":0,
-  "chicken-wrap":5,"oats-pot":3,"tuna-pitta":5,"milbona-crispbread":2})
+  "whey-milk":1,"chicken-wrap":5,"oats-pot":3,"tuna-pitta":5,"milbona-crispbread":2})
   .forEach(([k,v]) => { if (FIXED[k]) FIXED[k].timeMinutes = v; });
 
 /* Cheryl's Skyr moved into lunch — she's teaching at 2:30 */
@@ -338,7 +342,10 @@ const SLOT_OPTIONS = {
   breakfast: ["berry-oat","cherry-berry","gingerbread","almond-blueberry","bacon-cottage","salmon-eggs",
               "pb-banana-oats","skyr-bowl",
               "huel-milbona","huel-bottle","own-thing"],
-  afternoon: ["chicken-wrap","oats-pot","tuna-pitta","milbona-crispbread","banana-skyr","banana-skyr-150","milbona","cottage-rye","eggs-dukkah","biltong-apple",
+  morning:   ["whey-milk","milbona","banana-skyr-150","banana-skyr","eggs-dukkah","cottage-rye","biltong-apple",
+              "huel-bar","none","own-thing"],
+  afternoon: ["banana-skyr","banana-skyr-150","milbona","cottage-rye","eggs-dukkah","biltong-apple",
+              "chicken-wrap","oats-pot","tuna-pitta","milbona-crispbread",
               "huel-bar","whey-pear","prawns-pear","none","own-thing"]
 };
 
@@ -781,8 +788,8 @@ const WEEK_20261128 = {
 
 const WEEK_20261205 = {
   id:"2026-12-05", label:"5–11 Dec",
-  /* 7 Dec: new targets from today. Mon–Fri 2:30s moved to the bigger feeds that need
-     nothing new from the shop - the week was already bought. */
+  /* 7 Dec: new targets from today. Tue–Fri get a whey shake mid-morning and keep the 2:30s
+     already bought; Monday's oats pot was already made, so it carries the day. */
   days:[
     {id:"sat",label:"Sat",title:"Saturday",tags:"Home · cheat meal tonight",
      diners:["jon","cheryl","daughter"],
@@ -796,27 +803,27 @@ const WEEK_20261205 = {
      dinner:{kind:"recipe",id:"cheeseburger-potato-bowls",portions:5,daughter:true,alt:""}},
     {id:"mon",label:"Mon",title:"Monday",tags:"Home",
      diners:["jon","cheryl","daughter"],
-     breakfast:"gingerbread", afternoon:"oats-pot",
+     breakfast:"gingerbread", morning:"none", afternoon:"oats-pot",
      lunch:{kind:"leftover",from:"sun"},
      dinner:{kind:"recipe",id:"honey-garlic-salmon-smashed-potatoes",portions:5,daughter:true,alt:""}},
     {id:"tue",label:"Tue",title:"Tuesday",tags:"Home",
      diners:["jon","cheryl","daughter"],
-     breakfast:"berry-oat", afternoon:"oats-pot",
+     breakfast:"berry-oat", morning:"whey-milk", afternoon:"cottage-rye",
      lunch:{kind:"leftover",from:"mon"},
      dinner:{kind:"recipe",id:"pumpkin-turkey-orzo-sage",portions:5,daughter:true,alt:""}},
     {id:"wed",label:"Wed",title:"Wednesday",tags:"Home · slow cooker on in the morning",
      diners:["jon","cheryl","daughter"],
-     breakfast:"skyr-bowl", afternoon:"milbona-crispbread",
+     breakfast:"skyr-bowl", morning:"whey-milk", afternoon:"milbona",
      lunch:{kind:"leftover",from:"tue"},
      dinner:{kind:"recipe",id:"chicken-chickpea-tagine-slow-cooker",portions:5,daughter:true,alt:""}},
     {id:"thu",label:"Thu",title:"Thursday",tags:"Home",
      diners:["jon","cheryl","daughter"],
-     breakfast:"cherry-berry", afternoon:"oats-pot",
+     breakfast:"cherry-berry", morning:"whey-milk", afternoon:"eggs-dukkah",
      lunch:{kind:"leftover",from:"wed"},
      dinner:{kind:"recipe",id:"egg-fried-brown-rice-prawns",portions:5,daughter:true,alt:""}},
     {id:"fri",label:"Fri",title:"Friday",tags:"Home · SHOP TONIGHT",
      diners:["jon","cheryl","daughter"],
-     breakfast:"almond-blueberry", afternoon:"oats-pot",
+     breakfast:"almond-blueberry", morning:"whey-milk", afternoon:"banana-skyr-150",
      lunch:{kind:"leftover",from:"thu"},
      dinner:{kind:"recipe",id:"sesame-beef-lettuce-cups",portions:3,daughter:true,alt:""}}
   ]
@@ -943,6 +950,8 @@ FIXED["cottage-rye"].ing   = {jon:[I("Cottage cheese, low fat",150,"dairy",300),
   I("Rye crispbread",20,"cupboard",200,true), I("Chives",5,"fresh"), I("Lemons",15,"fresh")]};
 FIXED["eggs-dukkah"].ing   = {jon:[I("Eggs",110,"dairy",null,true), I("Plain Skyr",80,"dairy",1000,true),
   I("Dukkah",3,"cupboard",100,true), I("Lemons",5,"fresh")]};
+FIXED["whey-milk"].ing = {jon:[I("Whey protein powder",35,"cupboard",1000,true),
+  I("Semi-skimmed milk",300,"dairy",2000,true,"ml")]};
 FIXED["chicken-wrap"].ing = {jon:[I("High-protein wraps",61,"bakery",366), I("Chicken breast, raw",143,"meat-fish",650),
   I("Reduced-fat cream cheese",30,"dairy",200), I("Rocket or watercress",20,"fresh",60), I("Apples",150,"fresh")]};
 FIXED["oats-pot"].ing = {jon:[I("Rolled oats",45,"cupboard",1000,true), I("Whey protein powder",35,"cupboard",1000,true),
@@ -1177,6 +1186,12 @@ FIXED["eggs-dukkah"].recipe = R(
   null,
   "Two eggs is roughly 294mg of choline, 22\u00b5g of selenium and 50\u00b5g of iodine.");
 
+FIXED["whey-milk"].recipe = R(
+  ["<b>35g whey</b> — a level scoop and a bit","300ml semi-skimmed milk"],
+  ["Milk in the shaker first, then the whey. Shake hard for 20 seconds."],
+  null,
+  "<b>38g of protein</b> — one of the day's four big protein feeds, and the one to have after a morning session.");
+
 FIXED["chicken-wrap"].recipe = R(
   ["1 high-protein wrap (61g)","100g cooked chicken breast — about 143g raw","30g light soft cheese",
    "20g rocket","150g apple, weighed with the core out"],
@@ -1266,7 +1281,7 @@ const day = id => WEEK.days.find(d => d.id === id);
    box - and it is laid over the week as shipped each time the page loads. Saving the
    whole week froze it: a correction to the plan never reached a phone that had made
    one swap earlier in the week, until someone pressed Reset. */
-const SLOTS = ["breakfast","lunch","afternoon","dinner"];
+const SLOTS = ["breakfast","morning","lunch","afternoon","dinner"];
 function changes(w){
   const base = {}, out = {};
   BASE.days.forEach(d => base[d.id] = d);
@@ -1304,7 +1319,7 @@ function heal(w){
   let fixed = 0;
   w.days.forEach(d => {
     const b = base[d.id]; if (!b) return;
-    ["breakfast","lunch","afternoon","dinner"].forEach(sl => {
+    SLOTS.forEach(sl => {
       const m = d[sl];
       const bad =
         (typeof m === "string" && !FIXED[m]) ||
@@ -1377,7 +1392,7 @@ function leftoverPlate(r, who){
    flatters itself. 1,200 is an assumption, stated, not a measurement. */
 function assumedFree(d, who){
   let k = 0;
-  ["breakfast","lunch","afternoon","dinner"].forEach(sl => {
+  SLOTS.forEach(sl => {
     const m = d[sl];
     /* Cheryl's own version of the slot counts for her, not Jon's cheat meal */
     const id = (typeof m === "string") ? m
@@ -1412,13 +1427,13 @@ function ownSlotKcal(d, who){
      carried on her lunch - Jon's 2:30 grew on 7 December and hers did not. */
   const st = DATA.slotTargets || {};
   let k = 0;
-  ["breakfast","lunch","afternoon","dinner"].forEach(sl => {
+  SLOTS.forEach(sl => {
     const m = d[sl];
     const mine = (who === "cheryl" && m && m.kind === "fixed" && m.cheryl) ? m.cheryl : m;
     const f = FIXED[typeof mine === "string" ? mine : (mine && mine.id)] || {};
     if (!isFreeMeal(mine) || f.assumedKcal) return;
     /* Cheryl's 2:30 rides on her lunch, so her lunch slot carries both */
-    if (who === "cheryl" && sl === "afternoon") return;
+    if (who === "cheryl" && (sl === "afternoon" || sl === "morning")) return;
     k += who === "cheryl" ? (st[sl] || 0) * 0.75 + (sl === "lunch" ? CHERYL_LUNCH_ADDON.kcal : 0)
                           : (st[sl] || 0);
   });
@@ -1435,7 +1450,7 @@ function weekTotal(who){
 }
 
 const dayTotal = (d, who) => d.free ? ZERO :
-  ["breakfast","lunch","afternoon","dinner"].reduce((a,s) => add(a, mealFor(d,s,who)), ZERO);
+  SLOTS.reduce((a,s) => add(a, mealFor(d,s,who)), ZERO);
 
 /* Something else = no numbers, so the day is reported but not judged. */
 const isFreeMeal = m => {
@@ -1444,7 +1459,7 @@ const isFreeMeal = m => {
   if (m && m.kind === "recipe") return /^own-/.test(m.id);
   return false;
 };
-const freeSlots = d => ["breakfast","lunch","afternoon","dinner"].filter(sl => isFreeMeal(d[sl]));
+const freeSlots = d => SLOTS.filter(sl => isFreeMeal(d[sl]));
 
 /* Cheryl's 2:30 feed is carried on her lunch because she teaches - but it is still a meal,
    and if the lunch is "something else" the feed goes with it. Without this, setting every
@@ -1590,7 +1605,7 @@ function renderTotals(d){
 
   const free = freeSlots(d);
   if (free.length)
-    body += '<p class="fix">' + free.map(f => f === "afternoon" ? "2:30" : f).join(" and ") +
+    body += '<p class="fix">' + free.map(f => f === "afternoon" ? "2:30" : f === "morning" ? "mid-morning" : f).join(" and ") +
          ' is your own, so calories and protein are not scored. <b>Salt still is</b> \u2014 an ' +
          'untracked meal can only add to it.</p>';
 
@@ -1610,7 +1625,7 @@ function slotGap(slot, kcal){
   if (!t || !kcal) return "";
   const g = Math.round(kcal - t);
   if (Math.abs(g) <= 40) return '<p class="note">On target for a ' +
-    (slot === "afternoon" ? "2:30 feed" : slot) + ' \u2014 ' + t + ' kcal.</p>';
+    (slot === "afternoon" ? "2:30 feed" : slot === "morning" ? "mid-morning feed" : slot) + ' \u2014 ' + t + ' kcal.</p>';
   return '<p class="note' + (g > 0 ? ' warn' : '') + '"><b>' + (g > 0 ? "+" : "") + g +
     ' kcal against a ' + t + '</b> for this slot. Four slots at target make ' + TARGETS.jon.kcal.toLocaleString() + '; this one ' +
     (g > 0 ? 'has to come back off another meal.' : 'leaves room on another meal.') + '</p>';
@@ -1736,6 +1751,8 @@ function crispNote(r){
 /* Nothing about who eats what should have to be inferred from an absence. */
 function slotNote(d, slot){
   if (!d.diners.includes("cheryl")) return "";
+  if (slot === "morning")
+    return '<p class="note"><b>Jon only.</b> Nothing here for Cheryl.</p>';
   if (slot === "afternoon")
     return '<p class="note"><b>Jon only.</b> Cheryl is teaching at 2:30, so her Skyr and ' +
            'banana go with her lunch instead. Nothing here for her.</p>';
@@ -1782,7 +1799,7 @@ function photoImg(id){
 
 /* Jon is 1 share, Cheryl 0.75. The daughter is not modelled on the fixed items. */
 const sharesFor = (d, slot) =>
-  1 + (d.diners.includes("cheryl") && slot !== "afternoon" ? 0.75 : 0);
+  1 + (d.diners.includes("cheryl") && slot !== "afternoon" && slot !== "morning" ? 0.75 : 0);
 
 /* "Portions 3 \u00b7 recipe makes 5" read as though the recipe would make 5 whatever was
    set. The family set 3 for three dinners and could not tell what they were cooking. It is
@@ -1833,8 +1850,11 @@ function scaleNote(r, m, d){
 
 function mealCard(d, slot){
   const m = d[slot];
-  const solo = slot === "afternoon" && d.diners.includes("cheryl");
-  const label = (slot === "afternoon" ? "2:30" : slot[0].toUpperCase() + slot.slice(1)) +
+  /* weeks planned before 7 December have no mid-morning, so it is not shown at all */
+  if (m === undefined) return "";
+  const solo = (slot === "afternoon" || slot === "morning") && d.diners.includes("cheryl");
+  const label = (slot === "afternoon" ? "2:30" : slot === "morning" ? "Mid-morning"
+                 : slot[0].toUpperCase() + slot.slice(1)) +
                 (solo ? ' \u2014 Jon only' : '');
   const cls = solo ? ' solo' : '';
   let h;
@@ -2308,7 +2328,7 @@ function render(){
     return;
   }
   el.innerHTML = '<span class="tag">' + d.tags + '</span>' +
-    ["breakfast","lunch","afternoon","dinner"].map(s => mealCard(d, s)).join("");
+    SLOTS.map(s => mealCard(d, s)).join("");
   wire(d);
   enhancePickers(d);
 }
@@ -2594,7 +2614,7 @@ function buildList(){
     if (d.free) return;
 
     /* breakfasts, afternoon feeds and the roast accompaniments */
-    ["breakfast","afternoon","lunch","dinner"].forEach(slot => {
+    ["breakfast","morning","afternoon","lunch","dinner"].forEach(slot => {
       const m = d[slot];
       const f = (typeof m === "string") ? FIXED[m]
               : (m && m.kind === "fixed") ? FIXED[m.id] : null;

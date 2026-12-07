@@ -14344,10 +14344,11 @@
   "crispRule": "Chef's rule, 19 September: every dish carries one crisp element - 8-15g of toasted seed, nut or breadcrumb. Twenty-one of thirty-three had none, and the dishes this family already likes are, without exception, the ones that do. Costs 45-70 kcal a plate. 19 September re-cost: the jacket potatoes and the barley orzotto were the last two dishes with nothing crisp in them and both now carry a weighed garnish. Every live recipe in the file satisfies the rule.",
   "slotTargets": {
     "breakfast": 520,
+    "morning": 280,
     "lunch": 480,
-    "afternoon": 490,
+    "afternoon": 210,
     "dinner": 710,
-    "note": "Jon's four slots make 2,200 (7 December 2026, muscle gain). The 2:30 went from 190 to 490 and is Jon's alone, so Cheryl stays at 1,400: three-quarters of the shared slots plus her own small 2:30 on her lunch. Set at 1,900 on 19 September."
+    "note": "Jon's five slots make 2,200 (7 December 2026, muscle gain). The extra 300 is Jon's alone, as a protein drink mid-morning (280) and a lighter 2:30 (210), so Cheryl stays at 1,400: three-quarters of the shared slots plus her own small 2:30 on her lunch. A big 2:30 (about 490) with nothing mid-morning comes to the same day. Set at 1,900 on 19 September."
   },
   "coachRulings": {
     "source": "Coach rulings, 19 September 2026, in response to handover 4. Brief goes to v5.",
